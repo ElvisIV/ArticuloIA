@@ -10,7 +10,7 @@ Ruben Ignacio Bautista Apaza, Elvis Alberth Cantuta Quispe y Angeles Sarai River
 | Carpeta | Contenido |
 | --- | --- |
 | [01_Datasets](01_Datasets) | CSV original con 52.704 observaciones horarias de seis ciudades durante 2024 y ficha de procedencia. |
-| [02_Notebooks](02_Notebooks) | [ProyectoIA.ipynb](02_Notebooks/ProyectoIA.ipynb), con el preprocesamiento, los experimentos y sus salidas. |
+| [02_Notebooks](02_Notebooks) | Clasificación de calidad del aire y ejercicios de N reinas y N caballos. |
 | [03_Resultados](03_Resultados) | Figuras del informe y [métricas de la evaluación 80/20](03_Resultados/metricas_knn_80_20.csv). |
 | [04_Articulo_Cientifico](04_Articulo_Cientifico) | Artículo en [PDF](04_Articulo_Cientifico/Articulo_Contaminacion_Atmosferica.pdf) y [Word](04_Articulo_Cientifico/Articulo_Contaminacion_Atmosferica.docx). |
 | [05_Documentacion](05_Documentacion) | Informe del proyecto en [Markdown](05_Documentacion/Proyecto_IA.md) y [PDF](05_Documentacion/Proyecto_IA.pdf). |
@@ -31,6 +31,13 @@ jupyter lab
 ```
 
 Abre **02_Notebooks/ProyectoIA.ipynb** y ejecuta las celdas en orden. También puedes [abrir el notebook en Google Colab](https://colab.research.google.com/github/ElvisIV/ArticuloIA/blob/main/02_Notebooks/ProyectoIA.ipynb) y cargar [City_Types.csv](01_Datasets/Originales/City_Types.csv) cuando te lo pida.
+
+## Ejercicios de tablero
+
+- **N reinas**. [Notebook en GitHub](02_Notebooks/N_Reinas.ipynb) · [Abrir en Colab](https://colab.research.google.com/github/ElvisIV/ArticuloIA/blob/main/02_Notebooks/N_Reinas.ipynb).
+- **N caballos**. [Notebook en GitHub](02_Notebooks/N_Caballos.ipynb) · [Abrir en Colab](https://colab.research.google.com/github/ElvisIV/ArticuloIA/blob/main/02_Notebooks/N_Caballos.ipynb).
+
+Ambos ejercicios se pueden ejecutar sin el CSV de calidad del aire.
 
 ## Fuente de los datos
 
