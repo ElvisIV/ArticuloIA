@@ -1,0 +1,2 @@
+clase_positiva,particion,registros_prueba,exactitud,precision,sensibilidad,f1
+Industrial,80/20,10541,0.9709,0.9913,0.9501,0.9703
